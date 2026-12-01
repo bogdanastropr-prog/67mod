@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:music_disc_11"
+    },
+    "title": {
+      "text": "Перемотка"
+    },
+    "description": {
+      "text": "Ты уже видел эту сцену."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

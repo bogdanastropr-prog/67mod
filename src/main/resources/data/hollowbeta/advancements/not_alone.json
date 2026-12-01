@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:ender_eye"
+    },
+    "title": {
+      "text": "Ты не один"
+    },
+    "description": {
+      "text": "Он был в комнате с самого начала."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "dim=0": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=1": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=2": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=3": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=4": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=5": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=6": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=7": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=8": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=9": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=10": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=11": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=12": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=13": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=14": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=15": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=16": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=17": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=18": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=19": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=20": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=21": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=22": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=23": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=24": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=25": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=26": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=27": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=28": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=29": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=30": {
+      "model": "hollowbeta:block/entrance"
+    },
+    "dim=31": {
+      "model": "hollowbeta:block/entrance"
+    }
+  }
+}

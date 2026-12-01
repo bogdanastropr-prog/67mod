@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hollowbeta:block/altar_top",
+    "side": "hollowbeta:block/altar_side"
+  }
+}

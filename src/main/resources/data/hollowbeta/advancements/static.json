@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:redstone_torch"
+    },
+    "title": {
+      "text": "Помехи"
+    },
+    "description": {
+      "text": "Что-то пытается пробиться."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "hollowbeta:hotel",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "hollowbeta:hotel",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "whisper": {
+    "sounds": [
+      {
+        "name": "hollowbeta:whisper",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.whisper"
+  },
+  "knock": {
+    "sounds": [
+      {
+        "name": "hollowbeta:knock",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.knock"
+  },
+  "bell": {
+    "sounds": [
+      {
+        "name": "hollowbeta:bell",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.bell"
+  },
+  "heartbeat": {
+    "sounds": [
+      {
+        "name": "hollowbeta:heartbeat",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.heartbeat"
+  },
+  "scream": {
+    "sounds": [
+      {
+        "name": "hollowbeta:scream",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.scream"
+  },
+  "static": {
+    "sounds": [
+      {
+        "name": "hollowbeta:static",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.static"
+  },
+  "drone": {
+    "sounds": [
+      {
+        "name": "hollowbeta:drone",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.drone"
+  },
+  "breath": {
+    "sounds": [
+      {
+        "name": "hollowbeta:breath",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.breath"
+  },
+  "stinger": {
+    "sounds": [
+      {
+        "name": "hollowbeta:stinger",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.stinger"
+  },
+  "menu_select": {
+    "sounds": [
+      {
+        "name": "hollowbeta:menu_select",
+        "stream": false
+      }
+    ]
+  },
+  "menu_click": {
+    "sounds": [
+      {
+        "name": "hollowbeta:menu_click",
+        "stream": false
+      }
+    ]
+  },
+  "musicbox": {
+    "sounds": [
+      {
+        "name": "hollowbeta:musicbox",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.musicbox"
+  },
+  "piano": {
+    "sounds": [
+      {
+        "name": "hollowbeta:piano",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.piano"
+  },
+  "radio": {
+    "sounds": [
+      {
+        "name": "hollowbeta:radio",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.radio"
+  },
+  "creak": {
+    "sounds": [
+      {
+        "name": "hollowbeta:creak",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.creak"
+  },
+  "glitch": {
+    "sounds": [
+      {
+        "name": "hollowbeta:glitch",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.glitch"
+  },
+  "tinnitus": {
+    "sounds": [
+      {
+        "name": "hollowbeta:tinnitus",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.tinnitus"
+  },
+  "wind": {
+    "sounds": [
+      {
+        "name": "hollowbeta:wind",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.wind"
+  },
+  "step_a": {
+    "sounds": [
+      {
+        "name": "hollowbeta:step_a",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.step_a"
+  },
+  "step_b": {
+    "sounds": [
+      {
+        "name": "hollowbeta:step_b",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.step_b"
+  },
+  "step_c": {
+    "sounds": [
+      {
+        "name": "hollowbeta:step_c",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.step_c"
+  },
+  "shelf": {
+    "sounds": [
+      {
+        "name": "hollowbeta:shelf",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.shelf"
+  },
+  "laugh": {
+    "sounds": [
+      {
+        "name": "hollowbeta:laugh",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.laugh"
+  },
+  "door_slam": {
+    "sounds": [
+      {
+        "name": "hollowbeta:door_slam",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.door_slam"
+  },
+  "impact": {
+    "sounds": [
+      {
+        "name": "hollowbeta:impact",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.impact"
+  },
+  "screech": {
+    "sounds": [
+      {
+        "name": "hollowbeta:screech",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.screech"
+  },
+  "rumble": {
+    "sounds": [
+      {
+        "name": "hollowbeta:rumble",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.rumble"
+  },
+  "buzz": {
+    "sounds": [
+      {
+        "name": "hollowbeta:buzz",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.buzz"
+  },
+  "drip": {
+    "sounds": [
+      {
+        "name": "hollowbeta:drip",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.drip"
+  },
+  "scream2": {
+    "sounds": [
+      {
+        "name": "hollowbeta:scream2",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.scream2"
+  },
+  "scream3": {
+    "sounds": [
+      {
+        "name": "hollowbeta:scream3",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.scream3"
+  },
+  "mega_music": {
+    "sounds": [
+      {
+        "name": "hollowbeta:mega_music",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.hollowbeta.mega_music"
+  }
+}

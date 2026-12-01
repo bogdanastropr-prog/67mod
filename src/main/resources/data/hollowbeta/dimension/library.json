@@ -1,0 +1,18 @@
+{
+  "type": "hollowbeta:library",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "hollowbeta:library",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

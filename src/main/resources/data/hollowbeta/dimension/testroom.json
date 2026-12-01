@@ -1,0 +1,18 @@
+{
+  "type": "hollowbeta:testroom",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "hollowbeta:testroom",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

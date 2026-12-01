@@ -1,0 +1,18 @@
+{
+  "type": "hollowbeta:whitevoid",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "hollowbeta:whitevoid",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

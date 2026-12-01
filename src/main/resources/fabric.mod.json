@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "hollowbeta",
+  "version": "${version}",
+  "name": "Hollow Beta",
+  "description": "Кооперативный аномальный хоррор в духе старой беты: 30 измерений (бесконечная библиотека, жёлтые комнаты, подбедрочье), 17 чудовищ и искажённых игроков, ~270 событий, Колосс, ломающийся бедрок. By BogdanAstro.",
+  "authors": [
+    "BogdanAstro"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.bogdanastro.hollowbeta.HollowBeta"
+    ],
+    "client": [
+      "net.bogdanastro.hollowbeta.client.HollowBetaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
